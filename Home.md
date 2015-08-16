@@ -1,1 +1,1 @@
-[Раздел по Yii2](wefrwefwef)
+[Раздел по Yii2](https://github.com/vryabov1/info/wiki/Yii2)
